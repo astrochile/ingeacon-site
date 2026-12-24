@@ -6,10 +6,13 @@ export default function AnimatedCounter({
   target,
   suffix = "",
   duration = 1600,
+  thousands = false,
 }: {
   target: number;
   suffix?: string;
   duration?: number;
+  /** Muestra separador de miles con punto (17.000). Por defecto desactivado. */
+  thousands?: boolean;
 }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [value, setValue] = useState(0);
@@ -41,7 +44,7 @@ export default function AnimatedCounter({
 
   return (
     <span ref={ref}>
-      {value}
+      {thousands ? value.toLocaleString("es-CL") : value}
       {suffix}
     </span>
   );

@@ -18,7 +18,7 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "INGEACON | Sociedad Constructora",
   description:
-    "Empresa con base en Los Andes, especializada en el desarrollo y ejecución de proyectos de construcción para el sector público y privado. Más de 12 años de experiencia en obras civiles, piping, movimiento de tierra, fortificación de taludes y metalmecánica.",
+    "Empresa con base en Los Andes, especializada en el desarrollo y ejecución de proyectos de construcción para el sector público y privado. Más de 12 años de experiencia en obras civiles, piping, movimiento de tierra, fortificación de taludes, metalmecánica y limpieza de plantas fotovoltaicas.",
   keywords: [
     "INGEACON",
     "construcción",
@@ -27,6 +27,8 @@ export const metadata: Metadata = {
     "movimiento de tierra",
     "fortificación de taludes",
     "metalmecánica",
+    "limpieza de paneles solares",
+    "plantas fotovoltaicas",
     "Los Andes",
     "minería",
     "MINVU",

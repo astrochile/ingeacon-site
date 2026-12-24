@@ -31,13 +31,18 @@ const serviceThumbs: Record<string, { image: string; alt: string; desc: string }
     alt: "Montaje de estructura metálica industrial",
     desc: "Fabricación, montaje y mantenimiento de estructuras y equipos industriales.",
   },
+  "/servicios/plantas-fotovoltaicas": {
+    image: "/images/servicio-fotovoltaica-thumb.jpg",
+    alt: "Limpieza manual húmeda de paneles solares en planta fotovoltaica",
+    desc: "Limpieza de paneles solares a escala industrial, con cuadrillas y abastecimiento móvil de agua.",
+  },
 };
 
 const stats = [
   { value: 12, suffix: "+", label: "Años de experiencia" },
   { value: 35, suffix: "+", label: "Proyectos ejecutados" },
   { value: 20, suffix: "+", label: "Clientes y mandantes" },
-  { value: 5, suffix: "", label: "Líneas de servicio" },
+  { value: 6, suffix: "", label: "Líneas de servicio" },
 ];
 
 const pilares = [

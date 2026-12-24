@@ -12,6 +12,7 @@ const servicios = [
   { href: "/servicios/movimiento-de-tierra", label: "Movimiento de Tierra" },
   { href: "/servicios/fortificacion-de-taludes", label: "Fortificación de Taludes" },
   { href: "/servicios/metalmecanica", label: "Metalmecánica" },
+  { href: "/servicios/plantas-fotovoltaicas", label: "Plantas Fotovoltaicas" },
 ];
 
 function NavLink({

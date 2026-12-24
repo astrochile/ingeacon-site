@@ -92,7 +92,7 @@ export default function ServiceTemplate({ data }: { data: ServiceData }) {
               Conoce el resto de nuestros servicios
             </h3>
           </Reveal>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {data.otherServices.map((s, i) => (
               <Reveal key={s.href} delay={i * 80}>
               <Link

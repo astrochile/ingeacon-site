@@ -6,6 +6,7 @@ export const allServices: { href: string; label: string }[] = [
   { href: "/servicios/movimiento-de-tierra", label: "Movimiento de Tierra" },
   { href: "/servicios/fortificacion-de-taludes", label: "Fortificación de Taludes" },
   { href: "/servicios/metalmecanica", label: "Metalmecánica" },
+  { href: "/servicios/plantas-fotovoltaicas", label: "Plantas Fotovoltaicas" },
 ];
 
 function others(exceptHref: string) {
@@ -194,3 +195,56 @@ export const featuredProjects: {
     image: "/images/proyecto-enami-taltal.jpg",
   },
 ];
+
+// ---------------------------------------------------------------------------
+// Servicio 06 · Plantas Fotovoltaicas
+// Fuente: Presentación Comercial Fotovoltaica INGEACON (public/docs/INGEACON_Servicios_Fotovoltaicos.pdf)
+// ---------------------------------------------------------------------------
+export const plantasFotovoltaicas = {
+  number: "06",
+  eyebrow: "Plantas Fotovoltaicas",
+  title: "Limpieza de paneles solares a escala industrial",
+  description:
+    "Servicio de limpieza manual húmeda para parques solares, con cuadrillas de terreno y sistemas móviles de abastecimiento de agua.",
+  quote:
+    "Planificamos el servicio por frentes de trabajo, adaptando la dotación y logística a la configuración de cada instalación.",
+  heroImage: "/images/fotovoltaica-hero.jpg",
+  heroImageAlt: "Operario de INGEACON limpiando módulos fotovoltaicos con escobillón alimentado con agua",
+  pdf: "/docs/INGEACON_Servicios_Fotovoltaicos.pdf",
+
+  // Capacidad y productividad
+  capacidadMaxima: { value: 17000, label: "módulos / día", detail: "Capacidad máxima alcanzada con una dotación de 15 personas" },
+  stats: [
+    { value: 14000, prefix: "", suffix: "", label: "promedio diario de módulos limpiados" },
+    { value: 15, prefix: "", suffix: "", label: "personas en terreno" },
+    { value: 1, prefix: "", suffix: " L", label: "agua desmineralizada por módulo (prom.)" },
+    { value: 1133, prefix: "", suffix: "", label: "módulos/persona/día (aprox., a máxima capacidad)" },
+  ],
+  equiposImage: "/images/fotovoltaica-equipos.jpg",
+  equiposImageAlt: "Camionetas y carros de arrastre INGEACON con estanques de agua en planta solar",
+  fuente:
+    "Fuente: capacidad máxima informada por INGEACON; rendimiento diario y consumo según informe de cierre, dic. 2026. Productividad media de dotación: 17.000 módulos ÷ 15 personas.",
+
+  // Sistema móvil de limpieza
+  galeria: [
+    { image: "/images/fotovoltaica-carro.jpg", caption: "Carro de arrastre con estanque" },
+    { image: "/images/fotovoltaica-estanque.jpg", caption: "Estanque y equipo de impulsión" },
+    { image: "/images/fotovoltaica-escobillon.jpg", caption: "Escobillón alimentado con agua" },
+  ],
+  recursos: [
+    { value: "4", label: "camionetas" },
+    { value: "4", label: "carros de arrastre" },
+  ],
+  recursosDetalle: "Estanques móviles, motobombas, mangueras y escobillones con alimentación de agua.",
+
+  metodologia: [
+    { title: "Planificación y abastecimiento", text: "Coordinación con Operaciones. Carga de estanques móviles desde puntos de almacenamiento." },
+    { title: "Despliegue de cuadrillas", text: "Posicionamiento de camionetas y carros en los pasillos entre hileras." },
+    { title: "Limpieza de módulos", text: "Lavado manual húmedo con escobillones alimentados con agua desmineralizada." },
+    { title: "Inspección y entrega", text: "Revisión visual de terminación y recepción documentada por áreas." },
+  ],
+  controles:
+    "Temperatura según procedimiento y fabricante, protección de componentes eléctricos, gestión de mangueras y uso de EPP.",
+
+  otherServices: others("/servicios/plantas-fotovoltaicas"),
+};

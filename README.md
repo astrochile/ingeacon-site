@@ -13,6 +13,7 @@ Corporativo 2026.
 - `/servicios/movimiento-de-tierra`
 - `/servicios/fortificacion-de-taludes`
 - `/servicios/metalmecanica`
+- `/servicios/plantas-fotovoltaicas` — página propia (no usa ServiceTemplate): capacidad, sistema móvil, metodología. Datos en `plantasFotovoltaicas` de `lib/services.ts`; PDF descargable en `public/docs/INGEACON_Servicios_Fotovoltaicos.pdf`
 - `/experiencia` — Tabla de mandantes 2017–2026 + proyectos destacados
 - `/contacto` — Formulario + mapa
 
@@ -45,13 +46,18 @@ Abre http://localhost:3000
    comprimieron para web. Si el cliente tiene fotos en mayor resolución o
    quiere reemplazar alguna, están en `public/images/`.
 
+5. **Fotos fotovoltaicas**: la foto principal y la de camionetas/carros vienen
+   marcadas como "imagen referencial" en la presentación, y el sitio mantiene
+   esa leyenda. Si el cliente entrega fotos reales de terreno, reemplazar
+   `public/images/fotovoltaica-hero.jpg` y `fotovoltaica-equipos.jpg` (mismo nombre).
+
 ## Deploy (GitHub + Vercel)
 
 ```bash
 git init
 git add .
 git commit -m "Sitio INGEACON"
-git remote add origin https://github.com/tu-usuario/tu-repo.git
+git remote add origin https://github.com/astrochile/ingeacon-site.git
 git branch -M main
 git push -u origin main
 ```

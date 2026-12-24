@@ -35,6 +35,7 @@ export default function Footer() {
             <li><Link href="/servicios/movimiento-de-tierra" className="hover:text-orange transition-colors">Movimiento de Tierra</Link></li>
             <li><Link href="/servicios/fortificacion-de-taludes" className="hover:text-orange transition-colors">Fortificación de Taludes</Link></li>
             <li><Link href="/servicios/metalmecanica" className="hover:text-orange transition-colors">Metalmecánica</Link></li>
+            <li><Link href="/servicios/plantas-fotovoltaicas" className="hover:text-orange transition-colors">Plantas Fotovoltaicas</Link></li>
           </ul>
         </div>
 
