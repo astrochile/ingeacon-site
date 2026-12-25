@@ -172,6 +172,35 @@ export default function Page() {
         </div>
       </section>
 
+      {/* VIDEO DE TERRENO */}
+      <section className="bg-navy text-white section-pad">
+        <div className="container-page">
+          <Reveal>
+            <p className="eyebrow mb-3">Registro en terreno</p>
+            <h2 className="font-display font-bold text-3xl md:text-4xl mb-3">
+              Así trabajamos en terreno
+            </h2>
+            <p className="text-white/70 text-lg mb-10 max-w-2xl">
+              Mantención y limpieza de paneles fotovoltaicos, paso a paso, contada por nuestro equipo.
+            </p>
+          </Reveal>
+          <Reveal>
+            <div className="rounded-2xl overflow-hidden border border-white/10 bg-navy-deep aspect-video">
+              <video
+                className="w-full h-full object-cover"
+                controls
+                playsInline
+                preload="none"
+                poster={d.videoPoster}
+              >
+                <source src={d.video} type="video/mp4" />
+                Tu navegador no puede reproducir este video.
+              </video>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* METODOLOGÍA */}
       <section className="section-pad">
         <div className="container-page grid md:grid-cols-5 gap-12">

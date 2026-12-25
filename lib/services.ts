@@ -210,6 +210,8 @@ export const plantasFotovoltaicas = {
     "Planificamos el servicio por frentes de trabajo, adaptando la dotación y logística a la configuración de cada instalación.",
   heroImage: "/images/fotovoltaica-hero.jpg",
   heroImageAlt: "Operario de INGEACON limpiando módulos fotovoltaicos con escobillón alimentado con agua",
+  video: "/videos/fotovoltaica-terreno.mp4",
+  videoPoster: "/images/fotovoltaica-video-poster.jpg",
   pdf: "/docs/INGEACON_Servicios_Fotovoltaicos.pdf",
 
   // Capacidad y productividad

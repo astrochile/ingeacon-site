@@ -13,7 +13,7 @@ Corporativo 2026.
 - `/servicios/movimiento-de-tierra`
 - `/servicios/fortificacion-de-taludes`
 - `/servicios/metalmecanica`
-- `/servicios/plantas-fotovoltaicas` — página propia (no usa ServiceTemplate): capacidad, sistema móvil, metodología. Datos en `plantasFotovoltaicas` de `lib/services.ts`; PDF descargable en `public/docs/INGEACON_Servicios_Fotovoltaicos.pdf`
+- `/servicios/plantas-fotovoltaicas` — página propia (no usa ServiceTemplate): capacidad, sistema móvil, metodología. Datos en `plantasFotovoltaicas` de `lib/services.ts`; PDF descargable en `public/docs/INGEACON_Servicios_Fotovoltaicos.pdf`; video de terreno en `public/videos/fotovoltaica-terreno.mp4` (comprimido a 720p, ~21 MB)
 - `/experiencia` — Tabla de mandantes 2017–2026 + proyectos destacados
 - `/contacto` — Formulario + mapa
 
